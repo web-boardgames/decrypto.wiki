@@ -1,0 +1,1 @@
+<img width="1249" alt="image" src="https://github.com/web-boardgames/decrypto/assets/66371206/b7b08617-01d1-4611-b334-0d5bcf00b209">
